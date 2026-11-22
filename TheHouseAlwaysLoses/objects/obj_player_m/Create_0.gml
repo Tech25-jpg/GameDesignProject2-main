@@ -3,6 +3,14 @@ move_speed = 1;
 can_move = true;
 facing = 3;
 
+if (global.save_data.gender == 0) {
+	walk_sprites = [spr_male_player_right, spr_male_player_down, spr_male_player_left, spr_male_player_up];
+}
+else {
+	walk_sprites = [spr_female_player_walk_right, spr_female_player_walk_down, spr_female_player_walk_left, spr_female_player_walk_up];
+}
+sprite_index = walk_sprites[facing];
+
 currently_talking = noone;
 current_text = "";
 current_text_line_number = 0;

@@ -71,10 +71,11 @@ if (currently_talking == noone) {
 	var _spd = move_speed;
 
 	if (_h_input != 0 || _v_input != 0) {
-		if (_h_input > 0)      { facing = 0; sprite_index = spr_male_player_right; }
-		else if (_h_input < 0) { facing = 2; sprite_index = spr_male_player_left; }
-		else if (_v_input > 0) { facing = 1; sprite_index = spr_male_player_down; }
-		else                   { facing = 3; sprite_index = spr_male_player_up; }
+		if (_h_input > 0)      { facing = 0; }
+		else if (_h_input < 0) { facing = 2; }
+		else if (_v_input > 0) { facing = 1; }
+		else                   { facing = 3; }
+		sprite_index = walk_sprites[facing];
 		image_speed = 1;
 	}
 	else {

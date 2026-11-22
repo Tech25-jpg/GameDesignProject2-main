@@ -1,5 +1,5 @@
 state = 0;
-body ="Dear Esteemed Guest, \n\nCongratulations! You have been selected for a complimentary Royal Time Casino VIP membership. \n\nTo activate your card, please complete the short survey that follows.\n\Best of luck,\nRoyal Time Management";
+body ="Dear Esteemed Guest, \n\nCongratulations! You have been selected for a complimentary Royal Time Casino VIP membership. \n\nTo activate your membership card, please complete the short survey that follows.\n\Best of luck,\n -RTM";
 body_index = 0;
 gender_choice = 0;
 confirm_choice = 0;

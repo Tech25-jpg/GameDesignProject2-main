@@ -28,7 +28,7 @@ draw_rectangle(_x, _y, _x + _w, _y + _h, true);
 
 // Email header
 var _subject;
-if (state == 0)      _subject = "You're Invited: Complimentary VIP Membership";
+if (state == 0)      _subject = "You're Invited: Complimentary VIP Membership!";
 else if (state == 4) _subject = "Re: Survey Received";
 else                 _subject = "Re: Exclusive VIP Membership Survey";
 
@@ -55,10 +55,29 @@ if (state == 0) {
 	}
 }
 
+
 if (state >= 1 && state <= 3) {
+	var _box_x = _bx + 170;
+	var _box_y = _by + 45;
+	var _box_w = 64;
+	var _box_h = 64;
+	
+	draw_set_color(_red);
+	draw_rectangle(_box_x, _box_y, _box_x + _box_w, _box_y + _box_h, false);
+	draw_set_color(make_color_rgb(110, 20, 20));
+	draw_rectangle(_box_x + 4, _box_y + 4, _box_x + _box_w - 4, _box_y + _box_h - 4, false);
+	
+	var _prev = (gender_choice == 0) ? spr_male_player_down : spr_female_player_walk_down;
+	var _frames = sprite_get_number(_prev);
+	var _frame = (current_time div 150) mod _frames;
+	
+	draw_sprite_ext(_prev, _frame, _box_x + _box_w / 2, _box_y + _box_h / 2, 3, 3, 0, c_white, 1);
+	draw_set_color(_ink);
+	
 	draw_set_color(_red);
 	draw_text(_bx, _by, "ROYAL TIME VIP SURVEY");
 	draw_set_color(_ink);
+	
 
 	draw_text(_bx, _by + 28, "1. Which best describes you? *");
 	var _labels = ["Boy", "Girl"];
@@ -101,7 +120,7 @@ if (state >= 1 && state <= 3) {
 	draw_set_color(c_gray);
 	var _hint = "Up/Down: choose     Z: next";
 	if (state == 2) _hint = "Type your name, then press Enter";
-	if (state == 3) _hint = "Left/Right: choose     Z: confirm";
+	if (state == 3) _hint = "Left/Right: choose     Enter: confirm";
 	draw_text(_bx, _y + _h - 24, _hint);
 }
 
