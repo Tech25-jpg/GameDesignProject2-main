@@ -10,6 +10,7 @@
     {"name":"inst_5E696A52","path":"rooms/rm_casino_outside/rm_casino_outside.yy",},
     {"name":"inst_5C830B1","path":"rooms/rm_casino_outside/rm_casino_outside.yy",},
     {"name":"inst_681C0294","path":"rooms/rm_casino_outside/rm_casino_outside.yy",},
+    {"name":"inst_6EF16C9A","path":"rooms/rm_casino_outside/rm_casino_outside.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -18,6 +19,7 @@
         {"$GMRInstance":"v4","%Name":"inst_5E696A52","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5E696A52","objectId":{"name":"obj_gentleman_npc_dark","path":"objects/obj_gentleman_npc_dark/obj_gentleman_npc_dark.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":963.5,"y":266.0,},
         {"$GMRInstance":"v4","%Name":"inst_5C830B1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5C830B1","objectId":{"name":"obj_oak_tree","path":"objects/obj_oak_tree/obj_oak_tree.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":960.0,"y":224.0,},
         {"$GMRInstance":"v4","%Name":"inst_681C0294","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_681C0294","objectId":{"name":"obj_trashcan","path":"objects/obj_trashcan/obj_trashcan.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":928.0,"y":288.0,},
+        {"$GMRInstance":"v4","%Name":"inst_6EF16C9A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6EF16C9A","objectId":{"name":"obj_hot_dog_cart","path":"objects/obj_hot_dog_cart/obj_hot_dog_cart.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1033.0,"y":242.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Collisions","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Collisions","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":86,"TileCompressedData":[
           -1087,-2147483648,-13,278,-72,-2147483648,2,278,327,-11,-2147483648,2,229,278,-71,-2147483648,1,278,
