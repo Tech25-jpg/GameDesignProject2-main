@@ -184,6 +184,8 @@ else if (keyboard_check_pressed(ord("Z"))) {
 			
 			if (start_battle) {
 				start_battle = false;
+				global.battle_bg = spr_bg_battle_tutorial;
+				room_goto(rm_card_battle);
 			}
 		}
 	}

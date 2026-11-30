@@ -14,6 +14,10 @@ Pokémon G/S/C - "Trainers' Eyes Meet (Kimono Girl)", Licensed by Pokémon Co.
 Pokémon G/S - "2-23. Pokégear Radio - Poké Flute"
 Pokémon G/S - "2-20. Pokégear Radio - Pokémon Lullaby"
 
+[OFFICIAL]
+A Sky Full of Stars - "Track 28", Gamerip [2017]
+A Sky Full of Stars - "Track 1", Gamerip [2017]
+
 ━━━━━ • ━━━━━━━━━━ • ━━━━━
 Artist Contributions
 ━━━━━ • ━━━━━━━━━━ • ━━━━━
@@ -23,10 +27,11 @@ Sprite Tile sets (and Collision Tile set) created by KT on Aseprite (this took u
 Casino Chip Sprites by RK
 
 ━━━━━ • ━━━━━━━━━━ • ━━━━━
-Other Resources - The Spriters' Resource
+Other Resources - The Spriters' Resource, etc.
 ━━━━━ • ━━━━━━━━━━ • ━━━━━
 
 Pokémon Red - PokemonGb-RAeo
 Pokémon G/S - Game Boy_GBC - Characters - Characters (Overworld)
 Pokémon G/S - Game Boy_GBC - Background Locations - National Park (Bench Rip)
 Pokémon Red/Blue - Game Boy _ GBC - Pokémon Red _ Blue - Characters - Characters (Overworld)
+Battle Backgrounds v.2 [FREE TO USE] - kWharever [deviantart]
