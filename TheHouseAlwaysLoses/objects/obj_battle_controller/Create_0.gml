@@ -17,8 +17,13 @@ enum states {
 state = states.battlestart;
 alarm[0] = 60;
 
+flash_alpha = 0;
+flash_timer = 0;
+
 enemy_has_attacked = false;
 current_battle_message = "";
+global.save_data.spawn_x = obj_player.x;
+global.save_data.spawn_y = obj_player.y;
 
 if (!variable_global_exists("battle_bg")) global.battle_bg = spr_bg_battle_tutorial;
 battle_bg = global.battle_bg;
@@ -87,13 +92,51 @@ fade = 0;
 blackout_timer = 0;
 
 // Btn layout
-btn_scale = 3;
+btn_scale = 4;
 btn_w = sprite_get_width(spr_fight_btn) * btn_scale;
 btn_h = sprite_get_height(spr_fight_btn) * btn_scale;
-btn_x = display_get_gui_width() - btn_h * 2 - 40;
+btn_x = display_get_gui_width() - btn_w * 2 - 40;
 btn_y = display_get_gui_height() - btn_h * 2 - 40;
 
 btn_anim = [0, 0, 0, 0];
 btn_speed = 6;
 last_mx = -1;
 last_my = -1;
+
+story_lock = variable_global_exists("battle_story") ? global.battle_story : false;
+global.battle_story = false;
+
+pmon = { element: "Water", rank: "Jack" };
+enemy_card = undefined;
+enemy_dmg = 0;
+enemy_mult = 1;
+enemy_start_hp = -1;
+
+// Level & EXP
+player_level = 5;
+xp = 0;
+xp_max = 100;
+xp_shown = 0;
+xp_awarded = false;
+hp_shown = -1;
+
+player_atk_mult = 1;
+player_def_mult = 1;
+
+enemy_moves = [
+	{ name: "Bash", element: "Normal", power: 6, effect: "" },
+	{ name: "Soak Spray", element: "Water", power: 8, effect: "" },
+	{ name: "Hiss", element: "", power: 0, effect: "atk_down" },
+	{ name: "Tail Feather", element: "", power: 0, effect: "def_down" }
+];
+enemy_move = undefined;
+
+draw_bar = function(_spr, _x, _y, _s, _ox, _oy, _w, _h, _frac, _col) {
+	draw_sprite_ext(_spr, 0, _x, _y, _s, _s, 0, c_white, 1);
+	_frac = clamp(_frac, 0, 1);
+	if (_frac > 0) {
+		draw_set_color(_col);
+		draw_rectangle(_x + _ox * _s, _y + _oy * _s, _x + (_ox + _w * _frac) * _s - 1, _y + (_oy + _h) * _s - 1, false);
+		draw_set_color(c_white);
+	}
+};

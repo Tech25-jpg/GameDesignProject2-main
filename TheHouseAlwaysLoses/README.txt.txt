@@ -30,8 +30,9 @@ Casino Chip Sprites by RK
 Other Resources - The Spriters' Resource, etc.
 ━━━━━ • ━━━━━━━━━━ • ━━━━━
 
-Pokémon Red - PokemonGb-RAeo
+Pokémon Red - PokemonGb-RAeo [Font]
 Pokémon G/S - Game Boy_GBC - Characters - Characters (Overworld)
 Pokémon G/S - Game Boy_GBC - Background Locations - National Park (Bench Rip)
 Pokémon Red/Blue - Game Boy _ GBC - Pokémon Red _ Blue - Characters - Characters (Overworld)
 Battle Backgrounds v.2 [FREE TO USE] - kWharever [deviantart]
+DS _DSi - Pokémon Platinum - Backgrounds - Battle Backgrounds
