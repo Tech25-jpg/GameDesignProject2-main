@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_lavender_town",
+  "%Name":"snd_intro",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":114.96,
+  "duration":150.65334,
   "exportDir":"",
-  "name":"snd_lavender_town",
+  "name":"snd_intro",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_lavender_town.mp3",
-  "volume":0.85,
+  "soundFile":"snd_intro.mp3",
+  "volume":1.0,
 }

@@ -16,7 +16,7 @@ switch (state) {
 		fade = 0;
 		title_y = -200
 		title_vy = 0;
-		audio_play_sound(snd_sky_full_of_stars1, 1, true);	
+		audio_play_sound(snd_intro, 1, true);	
 	}
 break;
 
@@ -39,7 +39,7 @@ break;
 		if (_start) {
 			global.save_data = game_data_new();
 			audio_stop_all();
-			audio_play_sound(snd_pokelullaby, 1, true);
+			audio_play_sound(snd_sky_full_of_stars28, 1, true);
 			room_goto(rm_intro);
 		}
 		else if (keyboard_check_pressed(ord("C"))) {
