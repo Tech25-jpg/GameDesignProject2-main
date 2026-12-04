@@ -2,6 +2,7 @@
 move_speed = 1;
 can_move = true;
 facing = 3;
+warp_cooldown = 0;
 
 if (global.save_data.gender == 0) {
 	walk_sprites = [spr_male_player_right, spr_male_player_down, spr_male_player_left, spr_male_player_up];
@@ -39,3 +40,9 @@ if (global.load_pending) {
 	facing = global.save_data.facing;
 	global.load_pending = false;
 }
+
+warp_cooldown = 0;
+pending_warp_room = noone;
+pending_warp_x = 0;
+pending_warp_y = 0;
+pending_warp_facing = 3
