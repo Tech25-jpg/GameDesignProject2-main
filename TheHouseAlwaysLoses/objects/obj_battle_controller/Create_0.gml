@@ -1,4 +1,12 @@
 display_set_gui_size(1366, 768);
+
+if (audio_is_playing(snd_sky_full_of_stars28)) {
+    audio_stop_sound(snd_sky_full_of_stars28);
+}
+
+if (!audio_is_playing(snd_stage_3_boss)) {
+    audio_play_sound(snd_stage_3_boss, 1, true);
+}
 /// @desc - battle controller
 enum states {
 	battlestart,
@@ -187,6 +195,11 @@ end_battle = function(_won) {
 		variable_struct_set(_flags, "beat_tutorial", true);
 	}
 
+	global.battle_foe = "";
+	global.save_data.room_name = "rm_casino_outside";
+	global.load_pending = true;
+	audio_stop_sound(snd_stage_3_boss);
+	audio_play_sound(snd_sky_full_of_stars28, 1, true);
 	global.battle_foe = "";
 	global.save_data.room_name = "rm_casino_outside";
 	global.load_pending = true;

@@ -46,7 +46,7 @@ refresh = function() {
 		text = [
 			"Choo choo! Chugga chugga!",
 			"Express coming through! Make way!",
-			"...Okay, maybe for one second. Choo choo!"
+			"...Okay, maybe for one second. Choo choo!",
 		];
 	}
 };

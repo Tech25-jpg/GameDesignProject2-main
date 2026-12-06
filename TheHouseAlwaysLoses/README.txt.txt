@@ -17,6 +17,7 @@ Pokémon G/S - "2-20. Pokégear Radio - Pokémon Lullaby"
 [OFFICIAL]
 A Sky Full of Stars - "Track 28", Gamerip [2017]
 Persona 5 Royal - The Complete Soundtrack (2016) - Life Will Change -instrumental version-
+Thunder Force II - Big na Okata 3 (Stage 3 Boss), Gamerip
 
 ━━━━━ • ━━━━━━━━━━ • ━━━━━
 Artist Contributions

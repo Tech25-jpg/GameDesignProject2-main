@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_kimono_girl_theme",
+  "%Name":"snd_stage_3_boss",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":24.51,
+  "duration":103.236984,
   "exportDir":"",
-  "name":"snd_kimono_girl_theme",
+  "name":"snd_stage_3_boss",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_kimono_girl_theme.mp3",
-  "volume":0.8,
+  "soundFile":"snd_stage_3_boss.mp3",
+  "volume":1.0,
 }
