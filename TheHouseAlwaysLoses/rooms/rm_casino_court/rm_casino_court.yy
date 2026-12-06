@@ -33,6 +33,7 @@
     {"name":"inst_56AAC682","path":"rooms/rm_casino_court/rm_casino_court.yy",},
     {"name":"inst_3E5206AF","path":"rooms/rm_casino_court/rm_casino_court.yy",},
     {"name":"inst_64FC2527","path":"rooms/rm_casino_court/rm_casino_court.yy",},
+    {"name":"inst_5B1BAB49","path":"rooms/rm_casino_court/rm_casino_court.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -64,6 +65,7 @@
         {"$GMRInstance":"v4","%Name":"inst_56AAC682","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_56AAC682","objectId":{"name":"obj_cup_tree","path":"objects/obj_cup_tree/obj_cup_tree.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1088.0,"y":480.0,},
         {"$GMRInstance":"v4","%Name":"inst_3E5206AF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3E5206AF","objectId":{"name":"obj_cup_tree","path":"objects/obj_cup_tree/obj_cup_tree.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1216.0,"y":480.0,},
         {"$GMRInstance":"v4","%Name":"inst_64FC2527","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_64FC2527","objectId":{"name":"obj_oak_tree","path":"objects/obj_oak_tree/obj_oak_tree.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1139.5,"y":496.5,},
+        {"$GMRInstance":"v4","%Name":"inst_5B1BAB49","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5B1BAB49","objectId":{"name":"obj_gentleman_npc_dark","path":"objects/obj_gentleman_npc_dark/obj_gentleman_npc_dark.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1151.0,"y":548.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Collisions","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Collisions","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":86,"TileCompressedData":[
           -30,-2147483648,-3,0,2,620,1083,-10,411,2,1091,620,-3,0,-66,-2147483648,-3,0,2,620,1133,-10,411,5,1141,

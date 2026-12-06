@@ -140,3 +140,55 @@ draw_bar = function(_spr, _x, _y, _s, _ox, _oy, _w, _h, _frac, _col) {
 		draw_set_color(c_white);
 	}
 };
+
+
+enemy_max = -1;        
+enemy_hp_shown = -1;
+
+if (!variable_global_exists("battle_foe")) global.battle_foe = "";
+
+end_battle = function(_won) {
+	var _flags = global.save_data.flags;
+
+	if (global.battle_foe == "hotdog") {
+		var _n = variable_struct_exists(_flags, "sodas") ? variable_struct_get(_flags, "sodas") : 0;
+		variable_struct_set(_flags, "sodas", _n + 1);                 
+		variable_struct_set(_flags, "hotdog_done", true);
+		if (!_won) global.save_data.money = max(0, global.save_data.money - 10);
+	}
+	else if (_won) {
+		variable_struct_set(_flags, "beat_tutorial", true);
+	}
+
+	global.battle_foe = "";
+	global.load_pending = true;
+	room_goto(asset_get_index(global.save_data.room_name));
+};
+
+end_battle = function(_won) {
+	if (!variable_global_exists("save_data") || !is_struct(global.save_data)) {
+		global.save_data = {};
+	}
+	if (!variable_struct_exists(global.save_data, "flags") || !is_struct(global.save_data.flags)) {
+		global.save_data.flags = {};
+	}
+	var _flags = global.save_data.flags;
+
+	if (global.battle_foe == "hotdog") {
+		var _n = variable_struct_exists(_flags, "sodas") ? variable_struct_get(_flags, "sodas") : 0;
+		variable_struct_set(_flags, "sodas", _n + 1);
+		variable_struct_set(_flags, "hotdog_done", true);
+		if (!_won) {
+			var _money = variable_struct_exists(global.save_data, "money") ? global.save_data.money : 0;
+			global.save_data.money = max(0, _money - 10);
+		}
+	}
+	else if (_won) {
+		variable_struct_set(_flags, "beat_tutorial", true);
+	}
+
+	global.battle_foe = "";
+	global.save_data.room_name = "rm_casino_outside";
+	global.load_pending = true;
+	room_goto(rm_casino_outside);
+};

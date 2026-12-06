@@ -9,7 +9,7 @@ draw_set_font(fnt_dialogue);
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 draw_set_color(c_white);
-draw_text(_bx0, _by0 - 34, "YOUR MONSTER Lv. " + string(player_level));
+draw_text(_bx0, _by0 - 34, "PLACEHOLDER MONSTER " + string(player_level));
 
 var _hpf = hp_shown / obj_player.max_hp;
 var _hpc = (_hpf > 0.5) ? make_color_rgb(60, 200, 90) : ((_hpf > 0.2) ? c_yellow : c_red);
@@ -52,3 +52,29 @@ if (state == states.playerchoose || state == states.runask) {
 		draw_sprite_ext(_icons[i], _frame, btn_x + (i mod 2) * btn_w, btn_y + (i div 2) * btn_h, btn_scale, btn_scale, 0, c_white, 1);
 	}
 }
+
+// Enemy HP
+
+// Enemy HP
+var _ebx = 1000;
+var _eby = 60;
+var _ebs = 4;
+
+draw_set_font(fnt_dialogue);
+draw_set_halign(fa_left);
+draw_set_valign(fa_top);
+draw_set_color(c_white);
+draw_text(_ebx, _eby - 34, "DROPLOCK");
+
+var _ef = enemy_hp_shown / enemy_max;
+var _ec = (_ef > 0.5) ? make_color_rgb(60, 200, 90) : ((_ef > 0.2) ? c_yellow : c_red);
+
+var _bar_x_off = 8;
+var _bar_y_off = 14;
+var _bar_w     = 36;
+var _bar_h     = 3;
+
+draw_bar(spr_enemy_hp, _ebx, _eby, _ebs, _bar_x_off, _bar_y_off, _bar_w, _bar_h, _ef, _ec);
+
+var _enemy_hp_bottom = _eby + sprite_get_height(spr_enemy_hp) * _ebs;
+draw_text(_ebx, _enemy_hp_bottom + 4, string(ceil(enemy_hp_shown)) + " / " + string(enemy_max));

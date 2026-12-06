@@ -10,6 +10,10 @@ if (hp_shown == -1) hp_shown = obj_player.hp;
 hp_shown = lerp(hp_shown, obj_player.hp, 0.1);
 xp_shown = lerp(xp_shown, xp, 0.05);
 
+obj_enemy.hp = max(0, obj_enemy.hp);
+if (enemy_max == -1) { enemy_max = obj_enemy.hp; enemy_hp_shown = obj_enemy.hp; }
+enemy_hp_shown = lerp(enemy_hp_shown, obj_enemy.hp, 0.1);
+
 var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
 var _mouse_moved = (_mx != last_mx || _my != last_my);
@@ -83,8 +87,8 @@ switch (state) {
 			last_dmg = _r.dmg;
 			last_dmg = max(1, round(last_dmg * player_atk_mult));
 			last_mult = _r.mult;
-			obj_enemy.hp -= last_dmg;
 			
+			obj_enemy.hp -= last_dmg;
 			array_delete(hand, selected, 1);
 			if (array_length(deck) > 0) array_push(hand, array_pop(deck));
 			selected = clamp(selected, 0, max(0, array_length(hand) - 1));
@@ -201,30 +205,13 @@ case states.playerdeck:
 			if (xp_shown > xp_max - 1) {
 				player_level = 6;
 				current_battle_message = "You won! Your monster grew to Lv. 6!";
+				if (_z) {
+					end_battle(true);
+				}
 		} else {
 				current_battle_message = "You won the battle! Gained EXP!";
 		}
-		
-		if (_z && xp_shown > xp_max - 1) {
-			if (!variable_global_exists("save_data") || !is_struct(global.save_data)) {
-				global.save_data = {};
-			}
-			variable_struct_set(global.save_data, "flags", variable_struct_exists(global.save_data, "flags") ? global.save_data.flags : {});
-			variable_struct_set(global.save_data.flags, "beat_tutorial", true);
-			global.load_pending = true;
-			room_goto(rm_casino_outside);
-		}
-		
-		fade = 0;
-		blackout_timer = 0;
-		state = states.blackout
 
-	if (_z && xp_shown > xp_max - 1) {
-		variable_struct_set(global.save_data.flags, "beat_tutorial", true);
-		global.load_pending = true;
-		room_goto(asset_get_index(global.save_data.room_name));
-	}
-	
 } else {
 	fade = 0;
 	blackout_timer = 0;

@@ -155,8 +155,17 @@ if (choosing) {
 		choosing = false;
 		choice_line = -1;
 		
-		dialogue = (choice_index == 0) ? _npc.yes_text : _npc.no_text;
-		start_battle = (choice_index == 0);
+		if (choice_index == 0) {
+			dialogue = _npc.yes_text;
+			if (variable_instance_exists(_npc, "on_yes") && is_callable(_npc.on_yes)) {
+				_npc.on_yes();
+			}
+			start_battle = variable_instance_exists(_npc, "battle_on_yes") ? _npc.battle_on_yes : false;
+		} else {
+			dialogue = _npc.no_text;
+			start_battle = false;
+		}
+		
 		current_text_line_number = 0;
 		current_text = dialogue[0];
 		current_text_index = 0;

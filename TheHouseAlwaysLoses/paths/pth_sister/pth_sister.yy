@@ -1,0 +1,25 @@
+{
+  "$GMPath":"",
+  "%Name":"pth_sister",
+  "closed":false,
+  "kind":0,
+  "name":"pth_sister",
+  "parent":{
+    "name":"Objects",
+    "path":"folders/Objects.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":67.0,"y":55.0,},
+    {"speed":100.0,"x":68.0,"y":680.0,},
+    {"speed":100.0,"x":606.0,"y":687.0,},
+    {"speed":100.0,"x":891.7345,"y":704.3894,},
+    {"speed":100.0,"x":908.95575,"y":718.2832,},
+    {"speed":100.0,"x":1297.5044,"y":716.7434,},
+    {"speed":100.0,"x":1334.0177,"y":690.84955,},
+    {"speed":100.0,"x":1334.823,"y":59.778763,},
+    {"speed":100.0,"x":66.38937,"y":54.513275,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}
