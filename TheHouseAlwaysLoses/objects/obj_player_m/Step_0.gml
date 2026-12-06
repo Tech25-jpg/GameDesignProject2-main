@@ -1,3 +1,30 @@
+if (intro_pending && menu_state == MENU.CLOSED && currently_talking == noone) {
+	intro_delay--;
+
+	if (intro_delay <= 0) {
+		intro_pending = false;
+		variable_struct_set(global.save_data.flags, "arrived", true);
+
+		var _name = global.save_data.name;
+		dialogue = [
+			"...This is barmy!",
+			"I assumed the email was some kind of cruel joke, but turns out it was genuine, including the card itself!",
+			"A free VIP membership, just for filling in a survey. Who gets that lucky?",
+			"Well, " + _name + ", you won't win anything standing out here.",
+			"The casino is straight ahead. I can feel free to look around here in this small town before heading north.",
+			"(Press Z to talk to things. Press Enter to open the menu.)"
+		];
+
+		currently_talking = id;    
+		choice_line = -1;           
+		current_text_line_number = 0;
+		current_text_index = 0;
+		current_text = dialogue[0];
+		image_speed = 0;
+		image_index = 0;
+	}
+}
+
 // SAVE/LOAD/MENU
 var _card_target = (menu_state == MENU.CARD) ? 1 : 0;
 card_anim = lerp(card_anim, _card_target, 0.2);

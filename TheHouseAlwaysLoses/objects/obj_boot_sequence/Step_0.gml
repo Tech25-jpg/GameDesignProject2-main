@@ -1,4 +1,6 @@
-bg_scroll = (bg_scroll + 0.5) mod 64;
+bg_x = (bg_x + 0.5) mod 1280;
+bg_y = (bg_y + 0.28) mod 720;
+
 flash = max(0, flash - 0.04);
 timer++;
 
@@ -14,7 +16,7 @@ switch (state) {
 		state = 1;
 		timer = 0;
 		fade = 0;
-		title_y = -200
+		title_y = -200;
 		title_vy = 0;
 		audio_play_sound(snd_intro, 1, true);	
 	}
@@ -35,11 +37,13 @@ break;
 				timer = 0;
 			}
 		}
+	break;
+	case 2:
 		
 		if (_start) {
 			global.save_data = game_data_new();
-			audio_stop_all();
-			audio_play_sound(snd_sky_full_of_stars28, 1, true);
+			leave_fade = 0;
+			state = 4;
 			room_goto(rm_intro);
 		}
 		else if (keyboard_check_pressed(ord("C"))) {
@@ -57,4 +61,15 @@ break;
 		}
 	break;
 	
+
+	case 4:
+		leave_fade = min(1, leave_fade + 0.02);
+		audio_sound_gain(snd_intro, 1 - leave_fade, 0);
+		
+		if (leave_fade >= 1) {
+			audio_stop_all();
+			audio_sound_gain(snd_sky_full_of_stars28, 1, 0);
+			room_goto(rm_intro);
+		}
+	break;
 }

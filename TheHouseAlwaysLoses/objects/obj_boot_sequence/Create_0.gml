@@ -1,4 +1,7 @@
 audio_stop_all();
+bg_x = 0;
+bg_y = 0;
+leave_fade = 0;
 
 state = 0;
 timer = 0;
@@ -52,7 +55,7 @@ credits = [
 	"",
 	"Sprite Tile sets (and Collision Tile set) created by KT on Aseprite",
 	"",
-	"Casino Chip Sprites by RK",
+	"Casino Chip Sprites by CA",
 	"",
 	"Thanks for playing!"
 	];

@@ -46,3 +46,6 @@ pending_warp_room = noone;
 pending_warp_x = 0;
 pending_warp_y = 0;
 pending_warp_facing = 3
+
+intro_pending = !variable_struct_exists(global.save_data.flags, "arrived");
+intro_delay = 45;  
